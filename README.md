@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+
 # ⚡ Ratio Master Modern - Dark Edition
 
 Une application moderne et discrète pour la gestion de ratio BitTorrent avec communication tracker réelle.
